@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width-height-device,initial-scale=1.0" >
+    <script type="module" src="./events.js"></script>
+    <link href="./event.css" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+    </style>
+
+    <title>Notes For Yourself</title>
+
+
+</head>
+
+
+<body>
+
+    <header>Your Daily Life</header>
+
+
+
+    <div class="Welcome">
+        <div id="greeting"></div>
+        <button id="reveal">Reveal new quote</button>
+        <p id="quote"></p>
+        <span id="author"></span>
+         
+
+    </div>
+
+    <div class="task">
+        <h1>Daily Tasks</h1>
+
+        <form id="taskInput">
+            <input type=text id="textInput" placeholder="Type Your Task Here">
+
+            <button type="submit" id="addButton">
+                Add new task
+            </button>
+
+
+        </form>
+
+        <ul id="taskList">
+            <li>
+                <span class="task-text">Go to Gym</span>
+                <button class="completeButton">Done</button>
+                <button class="deleteButton">Delete</button>
+            </li>
+            <li>
+                <span class="task-text">Do Some School Work Silly Goose</span>
+                <button class="completeButton">Done</button>
+                <button class="deleteButton">Delete</button>
+            </li>
+            
+        </ul>
+        <p class="empty-Task" id="emptyTask" hidden>add task here</p>
+        <p class="empty-message" id="emptyMessage" hidden>Placeholder Message</p>
+
+    </div>
+
+    <footer>
+        <p>Hope you have an excellent day today!!!!</p>
+        
+    </footer>    
+
+
+
+</body>
+
+
+
+</html>
