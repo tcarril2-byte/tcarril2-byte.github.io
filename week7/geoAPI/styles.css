@@ -1,0 +1,81 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Questrial", sans-serif;
+    background: linear-gradient(135deg, #1cee62, #4df89f);
+    min-height: 100vh;
+}
+
+.content {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.location {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 15px;
+}
+
+#status {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#weatherCodeNow {
+    font-size: 50px;
+}
+
+#weatherNow {
+    font-size: 40px;
+    color: #0984e3;
+}
+
+.weather-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 15px 5px;
+}
+
+.day-card {
+    min-width: 160px;
+    background: #eaf4ff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    transition: transform 0.2s;
+}
+
+.day-card:hover {
+    transform: translateY(-5px);
+    background: #d6eaff;
+}
+
+.day-card h3 {
+    color: #2d3436;
+}
+
+.day-card p {
+    font-size: 14px;
+    color: #636e72;
+}
+
+.weather-emoji {
+    font-size: 35px;
+}
+
